@@ -14,6 +14,9 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 - [OTFT Relational Geometry Experiment 4](docs/RELATIONAL_GEOMETRY_3D_EXPERIMENT_4.md) — prescribed conformal 3-D torus, scalar curvature, Laplace–Beltrami operator, and multi-sector energy.
 - [OTFT Relational Geometry Experiment 3](docs/RELATIONAL_GEOMETRY_2D_EXPERIMENT_3.md) — prescribed conformal 2-D torus, curvature, Laplace–Beltrami operator, and relational energy.
 
+## Unified governing dynamics
+- [UPT-17: GENERIC Reversible–Dissipative Structure](docs/UPT_SEVENTEEN_GENERIC_STRUCTURE.md) — finite-dimensional shared evolution with antisymmetric Poisson and positive-semidefinite friction operators, degeneracy checks, energy conservation, and entropy production.
+
 ## Unified relational mathematics
 - [OTFT Unified Relational Mathematics 1.0](docs/RELATIONAL_MATHEMATICS_1.0.md) — unified finite-dimensional configuration space, graph and sector relational operators, common-action dynamics, relational-time hypothesis, and formal limits.
 
@@ -51,6 +54,7 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 - one_time_field/curved_relational_geometry.py — prescribed conformal 2-D metric, Gaussian curvature, and Laplace–Beltrami field operator.
 - one_time_field/relational_geometry_3d.py — prescribed conformal 3-D metric, scalar curvature, coupled Laplace–Beltrami operator, and refinement study.
 - one_time_field/dynamical_metric.py — static Euclidean conformal-factor minimization and Experiments 5–10.
+- one_time_field/upt17_generic.py — GENERIC-style reversible/dissipative dynamics and structural diagnostics.
 - one_time_field/relational_continuum.py — periodic 1-D multi-field graph-to-continuum energy and operator refinement study.
 - one_time_field/network.py — scalar graph diffusion.
 - one_time_field/upt6_continuum.py — Noether shift-charge and periodic continuum-equation probes.
