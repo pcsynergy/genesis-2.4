@@ -28,7 +28,7 @@ def cycle_operators():
     # Consistent orientation 0->1->2->0.
     skew=((0.,1.,-1.),(-1.,0.,1.),(1.,-1.,0.))
     grad_energy=(1.,0.,-1.)
-    grad_entropy=(0.,1.,-1.)
+    grad_entropy=(1.,1.,0.)
     return adjacency,laplacian,skew,grad_energy,grad_entropy
 
 
