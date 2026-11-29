@@ -8,6 +8,7 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 - [UPT Configuration-Space Formalization 0.1](docs/UPT_CONFIGURATION_SPACE.md) — defines model admissibility, constraints, relations, actualization, equivalence, and observables.
 
 ## Curved relational geometry
+- [OTFT Relational Geometry Experiment 4](docs/RELATIONAL_GEOMETRY_3D_EXPERIMENT_4.md) — prescribed conformal 3-D torus, scalar curvature, Laplace–Beltrami operator, and multi-sector energy.
 - [OTFT Relational Geometry Experiment 3](docs/RELATIONAL_GEOMETRY_2D_EXPERIMENT_3.md) — prescribed conformal 2-D torus, curvature, Laplace–Beltrami operator, and relational energy.
 
 ## Unified relational mathematics
@@ -45,6 +46,7 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 ## Implemented models
 - one_time_field/relational_math.py — finite-dimensional graph Laplacian, multi-field relational energy/gradient, and connected components.
 - one_time_field/curved_relational_geometry.py — prescribed conformal 2-D metric, Gaussian curvature, and Laplace–Beltrami field operator.
+- one_time_field/relational_geometry_3d.py — prescribed conformal 3-D metric, scalar curvature, coupled Laplace–Beltrami operator, and refinement study.
 - one_time_field/relational_continuum.py — periodic 1-D multi-field graph-to-continuum energy and operator refinement study.
 - one_time_field/network.py — scalar graph diffusion.
 - one_time_field/upt6_continuum.py — Noether shift-charge and periodic continuum-equation probes.
@@ -79,6 +81,7 @@ Requires Python 3.10 or newer.
     python research/examples/relational_math_experiment.py
     python research/examples/relational_continuum_experiment.py
     python research/examples/curved_relational_geometry_experiment.py
+    python research/examples/relational_geometry_3d_experiment.py
     python -m unittest discover -s research/tests -v
     python research/examples/minkowski_3plus1_experiment.py
     python research/examples/flrw_curved_experiment.py
