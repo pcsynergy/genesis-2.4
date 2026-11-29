@@ -141,6 +141,7 @@ def coupled_operator_3d(fields, coupling, length, epsilon=0.15):
 def refinement_3d(counts=(12,24,48), length=2*pi, epsilon=0.15):
     rows=[]
     modes=(1,1,1); wave=tuple(2*pi*m/length for m in modes)
+    q=2*pi/length
     k2=sum(v*v for v in wave)
     for n in counts:
         f=sample_field_3d(n,modes=modes)
