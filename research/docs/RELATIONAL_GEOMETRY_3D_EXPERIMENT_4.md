@@ -15,7 +15,7 @@ where coordinates are scaled to the periodic domain. For a scalar field in three
 \qquad
 R=e^{-2\sigma}(-4\Delta\sigma-2|\nabla\sigma|^2).
 \]
-These are standard conformal-transformation identities in dimension three.
+These are standard conformal-transformation identities in dimension three. The refinement reference includes the physical wave-number factor \\(2\\pi/L\\) in derivatives of the prescribed conformal profile, so the analytic comparison remains dimensionally consistent when the torus side length is varied.
 
 For multiple scalar sectors, the prototype applies a symmetric sector-coupling matrix to the scalar Laplace–Beltrami operators. The discretized Dirichlet energy uses the three-dimensional conformal weight: \(\sqrt{g}g^{ij}=e^{\sigma}\delta^{ij}\). Unlike the special two-dimensional case, the conformal factor does not cancel.
 
