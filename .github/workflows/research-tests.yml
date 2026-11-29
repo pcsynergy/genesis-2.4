@@ -95,6 +95,10 @@ jobs:
         run: python research/examples/upt_full_theory_experiment.py
       - name: Run UPT-16 unified governing-principle compatibility experiment
         run: python research/examples/upt16_unified_principle_experiment.py
+      - name: Run UPT-17 GENERIC structure tests
+        run: python -m unittest research.tests.test_upt17_generic -v
+      - name: Run UPT-17 GENERIC structure experiment
+        run: python research/examples/upt17_generic_experiment.py
 
       - name: Run curved 2-D relational geometry tests
         run: python -m unittest research.tests.test_curved_relational_geometry -v
