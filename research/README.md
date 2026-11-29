@@ -7,6 +7,9 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 - [UPT–OTFT Integration 0.1](docs/UPT_OTFT_INTEGRATION.md) — maps UPT onto the existing GENESIS research architecture and cosmological model without changing the validated equations or overstating physical claims.
 - [UPT Configuration-Space Formalization 0.1](docs/UPT_CONFIGURATION_SPACE.md) — defines model admissibility, constraints, relations, actualization, equivalence, and observables.
 
+## Dynamical metric emergence
+- [OTFT/UPT Experiments 5–10](docs/DYNAMICAL_METRIC_EXPERIMENTS_5_10.md) — static Euclidean scalar–conformal-factor variational model, source response, solver stability, refinement diagnostics, and parameter sensitivity.
+
 ## Curved relational geometry
 - [OTFT Relational Geometry Experiment 4](docs/RELATIONAL_GEOMETRY_3D_EXPERIMENT_4.md) — prescribed conformal 3-D torus, scalar curvature, Laplace–Beltrami operator, and multi-sector energy.
 - [OTFT Relational Geometry Experiment 3](docs/RELATIONAL_GEOMETRY_2D_EXPERIMENT_3.md) — prescribed conformal 2-D torus, curvature, Laplace–Beltrami operator, and relational energy.
@@ -47,6 +50,7 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 - one_time_field/relational_math.py — finite-dimensional graph Laplacian, multi-field relational energy/gradient, and connected components.
 - one_time_field/curved_relational_geometry.py — prescribed conformal 2-D metric, Gaussian curvature, and Laplace–Beltrami field operator.
 - one_time_field/relational_geometry_3d.py — prescribed conformal 3-D metric, scalar curvature, coupled Laplace–Beltrami operator, and refinement study.
+- one_time_field/dynamical_metric.py — static Euclidean conformal-factor minimization and Experiments 5–10.
 - one_time_field/relational_continuum.py — periodic 1-D multi-field graph-to-continuum energy and operator refinement study.
 - one_time_field/network.py — scalar graph diffusion.
 - one_time_field/upt6_continuum.py — Noether shift-charge and periodic continuum-equation probes.
