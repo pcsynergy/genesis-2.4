@@ -26,7 +26,13 @@ class CurvedRelationalGeometryTests(unittest.TestCase):
         k=gaussian_curvature_conformal_2d(64,self.length,0.2)
         self.assertGreater(max(max(row) for row in k),0)
         self.assertLess(min(min(row) for row in k),0)
-        self.assertAlmostEqual(sum(sum(row) for row in k)/(64*64),0.0,places=2)
+        # Gauss-Bonnet constrains the area-weighted integral, not the
+        # unweighted arithmetic mean of samples on a nonuniform metric.
+        from math import exp
+        sigma=conformal_factor(64,self.length,0.2)
+        area_integral=sum(sum(k[i][j]*exp(2*sigma[i][j]) for j in range(64))
+                          for i in range(64))
+        self.assertAlmostEqual(area_integral,0.0,delta=2.0)
 
     def test_2d_conformal_energy_cancellation(self):
         flat=curved_relational_energy_2d(self.fields,self.c,self.length,epsilon=0)
