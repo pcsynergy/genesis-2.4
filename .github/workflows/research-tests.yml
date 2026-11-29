@@ -81,6 +81,8 @@ jobs:
         run: python research/examples/upt10_action_principle_experiment.py
       - name: Run OTFT relational graph-to-continuum experiment
         run: python research/examples/relational_continuum_experiment.py
+      - name: Run OTFT flat 2-D relational geometry experiment
+        run: python research/examples/relational_geometry_2d_experiment.py
       - name: Run UPT-11 continuum-limit experiment
         run: python research/examples/upt11_continuum_limit_experiment.py
       - name: Run UPT-12 dimensional scaling and observability experiment
