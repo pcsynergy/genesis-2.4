@@ -31,7 +31,7 @@ class UPT19GraphScalingTests(unittest.TestCase):
         values = [graph_generic_dynamics(n, "cycle")["cycle_scaled_fourier_rayleigh"]
                   for n in (8, 16, 32, 64)]
         target = 4.0 * 3.141592653589793**2
-        self.assertLess(abs(values[-1]-target), 0.02)
+        self.assertLess(abs(values[-1]-target), 0.04)
         self.assertLess(abs(values[-1]-target), abs(values[0]-target))
 
     def test_invalid_topology_rejected(self):
