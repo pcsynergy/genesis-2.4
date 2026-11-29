@@ -13,6 +13,7 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 ## UPT experiments
 - [UPT-3: Two-Component Relational Unity Experiment](docs/UPT_THREE_EXPERIMENT.md) — exact two-node graph-coupling model, common/difference modes, analytic solution, and software tests.
 - [OTFT Relational Continuum Experiment 1](docs/RELATIONAL_CONTINUUM_EXPERIMENT_1.md) — regular periodic graph-to-continuum limit for multi-field Dirichlet energy and variational operator.
+- [OTFT Relational Geometry Experiment 2](docs/RELATIONAL_GEOMETRY_2D_EXPERIMENT_2.md) — flat 2-D periodic square-lattice energy, operator convergence, and isotropy checks.
 
 ## UPT experiments
 - [UPT-3: Two-Component Relational Unity Experiment](docs/UPT_THREE_EXPERIMENT.md) — exact two-node model and common/difference modes.
