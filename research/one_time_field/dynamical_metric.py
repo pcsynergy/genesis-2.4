@@ -64,7 +64,7 @@ def _energy_gradient(sigma, source, length, kappa, mass2, quartic, coupling):
 
 def solve_dynamical_metric(field, length=2*pi, kappa=1.0, mass2=1.0,
                            quartic=0.2, coupling=1.0, initial_sigma=None,
-                           tolerance=1e-8, max_iterations=5000):
+                           tolerance=2e-7, max_iterations=5000):
     """Minimize E[sigma,phi]; return sigma and auditable solver diagnostics."""
     n=len(field); _validate(n,length,kappa,mass2,quartic,coupling)
     if not isfinite(tolerance) or tolerance<=0 or not isinstance(max_iterations,int) or max_iterations<1:
