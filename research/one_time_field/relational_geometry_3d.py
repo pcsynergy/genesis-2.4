@@ -156,9 +156,8 @@ def refinement_3d(counts=(12,24,48), length=2*pi, epsilon=0.15):
                     value=cos(phase)
                     # grad(sigma).grad(f), with sigma=eps*cos(x)cos(y)cos(z)
                     x,y,z=2*pi*i/n,2*pi*j/n,2*pi*k/n
-                    gs=(-epsilon*sin_safe(x)*cos(y)*cos(z),
-                        -epsilon*cos(x)*sin_safe(y)*cos(z),
-                        -epsilon*cos(x)*cos(y)*sin_safe(z))
+                    gs=tuple(-epsilon*q*v for v in (sin_safe(x)*cos(y)*cos(z),
+                        cos(x)*sin_safe(y)*cos(z),cos(x)*cos(y)*sin_safe(z)))
                     gf=tuple(-wave[a]*sin_safe(phase) for a in range(3))
                     line.append(exp(-2*sigma[i][j][k])*(-k2*value+sum(gs[a]*gf[a] for a in range(3))))
                 plane.append(tuple(line))
