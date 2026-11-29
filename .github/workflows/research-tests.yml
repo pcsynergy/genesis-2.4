@@ -99,6 +99,10 @@ jobs:
         run: python -m unittest research.tests.test_upt17_generic -v
       - name: Run UPT-17 GENERIC structure experiment
         run: python research/examples/upt17_generic_experiment.py
+      - name: Run UPT-18 graph-derived operator tests
+        run: python -m unittest research.tests.test_upt18_graph_operators -v
+      - name: Run UPT-18 graph-derived operator experiment
+        run: python research/examples/upt18_graph_operators_experiment.py
 
       - name: Run curved 2-D relational geometry tests
         run: python -m unittest research.tests.test_curved_relational_geometry -v
