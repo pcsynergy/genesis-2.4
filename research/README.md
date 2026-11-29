@@ -7,6 +7,9 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 - [UPT–OTFT Integration 0.1](docs/UPT_OTFT_INTEGRATION.md) — maps UPT onto the existing GENESIS research architecture and cosmological model without changing the validated equations or overstating physical claims.
 - [UPT Configuration-Space Formalization 0.1](docs/UPT_CONFIGURATION_SPACE.md) — defines model admissibility, constraints, relations, actualization, equivalence, and observables.
 
+## Curved relational geometry
+- [OTFT Relational Geometry Experiment 3](docs/RELATIONAL_GEOMETRY_2D_EXPERIMENT_3.md) — prescribed conformal 2-D torus, curvature, Laplace–Beltrami operator, and relational energy.
+
 ## Unified relational mathematics
 - [OTFT Unified Relational Mathematics 1.0](docs/RELATIONAL_MATHEMATICS_1.0.md) — unified finite-dimensional configuration space, graph and sector relational operators, common-action dynamics, relational-time hypothesis, and formal limits.
 
@@ -41,6 +44,7 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 
 ## Implemented models
 - one_time_field/relational_math.py — finite-dimensional graph Laplacian, multi-field relational energy/gradient, and connected components.
+- one_time_field/curved_relational_geometry.py — prescribed conformal 2-D metric, Gaussian curvature, and Laplace–Beltrami field operator.
 - one_time_field/relational_continuum.py — periodic 1-D multi-field graph-to-continuum energy and operator refinement study.
 - one_time_field/network.py — scalar graph diffusion.
 - one_time_field/upt6_continuum.py — Noether shift-charge and periodic continuum-equation probes.
@@ -74,6 +78,7 @@ Requires Python 3.10 or newer.
 
     python research/examples/relational_math_experiment.py
     python research/examples/relational_continuum_experiment.py
+    python research/examples/curved_relational_geometry_experiment.py
     python -m unittest discover -s research/tests -v
     python research/examples/minkowski_3plus1_experiment.py
     python research/examples/flrw_curved_experiment.py
