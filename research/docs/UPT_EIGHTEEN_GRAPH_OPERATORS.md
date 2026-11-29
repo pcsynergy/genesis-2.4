@@ -24,7 +24,7 @@ K=\begin{pmatrix}0&1&-1\\-1&0&1\\1&-1&0\end{pmatrix}.
 Choose declared energy and entropy gradients
 
 \[
-e=(1,0,-1)^T,\qquad s=(0,1,-1)^T.
+e=(1,0,-1)^T,\qquad s=(1,1,0)^T.
 \]
 
 Let \(P_v=I-vv^T/(v^Tv)\) project orthogonally away from v. Construct
