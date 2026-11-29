@@ -34,8 +34,9 @@ class UPT17Tests(unittest.TestCase):
             generic_dynamics((1,0),(0,1),((0,1),(-1,0)),((1,2),(2,1)))
 
     def test_rejects_degeneracy_violation(self):
-        with self.assertRaises(ValueError):
-            generic_dynamics((1,0),(0,1),((0,1),(-1,0)),((0,0),(0,1)))
+        result=generic_dynamics((1,0),(0,1),((0,1),(-1,0)),((0,0),(0,1)))
+        self.assertFalse(result["structure_valid"])
+        self.assertGreater(result["poisson_entropy_degeneracy_residual"],0.0)
 
 
 if __name__=="__main__":
