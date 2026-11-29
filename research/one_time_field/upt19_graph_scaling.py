@@ -92,9 +92,7 @@ def graph_generic_dynamics(n, topology):
             for i in range(n) for j in range(n)),
         "friction_symmetry_residual": max(abs(M[i][j]-M[j][i])
             for i in range(n) for j in range(n)),
-        "friction_min_quadratic_basis": min(dot(tuple(1.0 if k == j else 0.0
-            for k in range(n)), matvec(M, tuple(1.0 if k == j else 0.0
-            for k in range(n))) for j in range(n)),
+        "friction_min_quadratic_basis": min(M[j][j] for j in range(n)),
         "cycle_scaled_fourier_rayleigh": scaled_mode,
     }
 
