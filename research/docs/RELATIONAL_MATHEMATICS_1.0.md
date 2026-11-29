@@ -156,3 +156,29 @@ The unified relational model places multiple distinguishable field sectors in on
 **Foundational mathematical statement:** A unified system is a structured whole whose components remain distinguishable and whose dynamics depend on explicitly defined relations among them.
 
 **Attribution:** Pablo Salvador Cardenas.
+
+
+## 13. Controlled continuum extension
+
+The finite graph energy has a controlled continuum counterpart on a regular periodic one-dimensional lattice. The separate implementation and numerical study are documented in [OTFT Relational Continuum Experiment 1](RELATIONAL_CONTINUUM_EXPERIMENT_1.md).
+
+For a uniform grid with spacing \(\Delta x=L/N\), nearest-neighbor edge weights \(1/\Delta x\), and periodic boundary conditions, the discrete multi-sector energy is
+\[
+E_N=\frac12\sum_{a,b}C_{ab}\phi_a^T L_N\phi_b
+\]
+and approximates
+\[
+E=\frac12\int_0^L\sum_{a,b}C_{ab}
+\partial_x\phi_a\,\partial_x\phi_b\,dx.
+\]
+Its continuum variational derivative is
+\[
+\frac{\delta E}{\delta\phi_a}
+=-\sum_b C_{ab}\partial_x^2\phi_b.
+\]
+For sampled Fourier modes, the regular-grid stencil has relative factor
+\[
+\frac{4\sin^2(k\Delta x/2)}{k^2\Delta x^2}
+=1+O(\Delta x^2),
+\]
+so this particular scheme exhibits second-order energy and operator convergence. This is a consistency result for a periodic uniform lattice and smooth modes. It is not a general graph-to-manifold convergence theorem and does not establish a physical spacetime interpretation.
