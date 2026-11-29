@@ -100,3 +100,8 @@ jobs:
         run: python -m unittest research.tests.test_curved_relational_geometry -v
       - name: Run curved 2-D relational geometry experiment
         run: python research/examples/curved_relational_geometry_experiment.py
+
+      - name: Run prescribed 3-D relational geometry tests
+        run: python -m unittest research.tests.test_relational_geometry_3d -v
+      - name: Run prescribed 3-D relational geometry experiment
+        run: python research/examples/relational_geometry_3d_experiment.py
