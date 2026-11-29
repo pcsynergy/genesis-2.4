@@ -1,6 +1,6 @@
 """UPT-17 tests for GENERIC reversible/dissipative compatibility."""
 import unittest
-from one_time_field.upt17_generic import generic_dynamics, canonical_demo
+from research.one_time_field.upt17_generic import generic_dynamics, canonical_demo
 
 
 class UPT17Tests(unittest.TestCase):
