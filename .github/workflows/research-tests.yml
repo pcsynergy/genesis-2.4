@@ -101,6 +101,11 @@ jobs:
       - name: Run curved 2-D relational geometry experiment
         run: python research/examples/curved_relational_geometry_experiment.py
 
+      - name: Run dynamical metric Experiments 5-10 tests
+        run: python -m unittest research.tests.test_dynamical_metric -v
+      - name: Run dynamical metric Experiments 5-10
+        run: python research/examples/dynamical_metric_experiments_5_10.py
+
       - name: Run prescribed 3-D relational geometry tests
         run: python -m unittest research.tests.test_relational_geometry_3d -v
       - name: Run prescribed 3-D relational geometry experiment
