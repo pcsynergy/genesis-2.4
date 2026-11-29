@@ -12,6 +12,7 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 
 ## UPT experiments
 - [UPT-3: Two-Component Relational Unity Experiment](docs/UPT_THREE_EXPERIMENT.md) — exact two-node graph-coupling model, common/difference modes, analytic solution, and software tests.
+- [OTFT Relational Continuum Experiment 1](docs/RELATIONAL_CONTINUUM_EXPERIMENT_1.md) — regular periodic graph-to-continuum limit for multi-field Dirichlet energy and variational operator.
 
 ## UPT experiments
 - [UPT-3: Two-Component Relational Unity Experiment](docs/UPT_THREE_EXPERIMENT.md) — exact two-node model and common/difference modes.
@@ -39,6 +40,7 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 
 ## Implemented models
 - one_time_field/relational_math.py — finite-dimensional graph Laplacian, multi-field relational energy/gradient, and connected components.
+- one_time_field/relational_continuum.py — periodic 1-D multi-field graph-to-continuum energy and operator refinement study.
 - one_time_field/network.py — scalar graph diffusion.
 - one_time_field/upt6_continuum.py — Noether shift-charge and periodic continuum-equation probes.
 - one_time_field/harmonic.py — phase-coupled oscillator network.
@@ -70,6 +72,7 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 Requires Python 3.10 or newer.
 
     python research/examples/relational_math_experiment.py
+    python research/examples/relational_continuum_experiment.py
     python -m unittest discover -s research/tests -v
     python research/examples/minkowski_3plus1_experiment.py
     python research/examples/flrw_curved_experiment.py
