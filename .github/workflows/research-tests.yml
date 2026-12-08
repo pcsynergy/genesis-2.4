@@ -118,3 +118,8 @@ jobs:
         run: python -m unittest research.tests.test_relational_geometry_3d -v
       - name: Run prescribed 3-D relational geometry experiment
         run: python research/examples/relational_geometry_3d_experiment.py
+
+      - name: Run UPT-26 emergent coherence tests
+        run: python -m unittest research.tests.test_upt26_emergent_coherence -v
+      - name: Run UPT-26 emergent coherence experiment
+        run: python research/examples/upt26_emergent_coherence_experiment.py
