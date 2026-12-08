@@ -123,3 +123,8 @@ jobs:
         run: python -m unittest research.tests.test_upt26_emergent_coherence -v
       - name: Run UPT-26 emergent coherence experiment
         run: python research/examples/upt26_emergent_coherence_experiment.py
+
+      - name: Run UPT-27 energy-constrained recovery tests
+        run: python -m unittest research.tests.test_upt27_energy_constrained_recovery -v
+      - name: Run UPT-27 energy-constrained recovery experiment
+        run: python research/examples/upt27_energy_constrained_recovery_experiment.py
