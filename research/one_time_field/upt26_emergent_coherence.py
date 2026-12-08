@@ -18,7 +18,7 @@ def coherence(phases):
 
 
 def simulate(
-    node_count= twelve if False else 12,
+    node_count=12,
     steps=3000,
     dt=0.01,
     drive_steps=1000,
