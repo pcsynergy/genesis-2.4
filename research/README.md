@@ -21,6 +21,9 @@ This experimental research layer is separate from the legacy GENESIS 2.4 simulat
 ## Emergent coherence and reorganization
 - [UPT-26: Emergent Coherence, Structural Damage, and Relational Recovery](docs/UPT_TWENTY_SIX_EMERGENT_COHERENCE.md) — dimensionless phase-network experiment comparing damage and explicit repair; not a physical stress or spacetime model.
 
+## Energy-constrained recovery
+- [UPT-27: Energy-Constrained Emergent Recovery](docs/UPT_TWENTY_SEVEN_ENERGY_CONSTRAINED_RECOVERY.md) — derives a target-directed recovery flow from the UPT-20 constrained Onsager mobility; tests energy conservation and entropy-like production in a dimensionless model.
+
 ## Unified relational mathematics
 - [OTFT Unified Relational Mathematics 1.0](docs/RELATIONAL_MATHEMATICS_1.0.md) — unified finite-dimensional configuration space, graph and sector relational operators, common-action dynamics, relational-time hypothesis, and formal limits.
 
