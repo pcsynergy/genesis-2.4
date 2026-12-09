@@ -64,11 +64,11 @@ def _mse(predicted, observed, stop):
 
 
 def _grid_fit(observed, node_count, dt, steps, sample_every,
-              train_count, alpha_bounds, mu_bounds, divisions=25):
+              train_count, alpha_bounds, mu_bounds, divisions=10):
     a_lo, a_hi = alpha_bounds
     m_lo, m_hi = mu_bounds
     best = None
-    for _ in range(4):
+    for _ in range(3):
         da = (a_hi-a_lo)/divisions
         dm = (m_hi-m_lo)/divisions
         for ia in range(divisions+1):
