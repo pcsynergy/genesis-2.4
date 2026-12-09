@@ -132,3 +132,7 @@ jobs:
         run: python -m unittest research.tests.test_upt28_coupled_network_recovery -v
       - name: Run UPT-28 coupled-network recovery experiment
         run: python research/examples/upt28_coupled_network_recovery_experiment.py
+      - name: Run UPT-29 identifiability tests
+        run: python -m unittest research.tests.test_upt29_identifiability -v
+      - name: Run UPT-29 identifiability experiment
+        run: python research/examples/upt29_identifiability_experiment.py
