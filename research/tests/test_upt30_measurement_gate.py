@@ -53,7 +53,7 @@ class UPT30MeasurementGateTests(unittest.TestCase):
     def test_rejects_time_leakage(self):
         data = rows()
         for row in data:
-            if row["time_s"] == "3":
+            if row["time_s"] == "2" and row["node_id"] == "A":
                 row["split"] = "train"
         with self.assertRaisesRegex(ValueError, "strictly after"):
             validate_records(data, META)
