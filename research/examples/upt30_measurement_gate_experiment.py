@@ -15,7 +15,7 @@ metadata = {
         "coherence": "dimensionless",
     },
     "preregistration_id": "UPT-30-software-fixture",
-    "independent_acquisition": True,
+    "independent_acquisition": False,
 }
 
 records = []
@@ -30,5 +30,8 @@ for time_s, split in ((0, "train"), (1, "train"), (2, "test"), (3, "test")):
 
 if __name__ == "__main__":
     print("UPT-30 — Independent Measurement Gate")
-    print(validate_records(records, metadata))
-    print("This is a synthetic software fixture, not an independent measurement.")
+    try:
+        print(validate_records(records, metadata))
+    except ValueError as error:
+        print("Expected rejection of synthetic fixture:", error)
+    print("No synthetic fixture is admitted as independent physical data.")
