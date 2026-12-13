@@ -136,3 +136,8 @@ jobs:
         run: python -m unittest research.tests.test_upt29_identifiability -v
       - name: Run UPT-29 identifiability experiment
         run: python research/examples/upt29_identifiability_experiment.py
+
+      - name: Run UPT-30 independent measurement gate tests
+        run: python -m unittest research.tests.test_upt30_measurement_gate -v
+      - name: Run UPT-30 measurement gate fixture
+        run: python research/examples/upt30_measurement_gate_experiment.py
