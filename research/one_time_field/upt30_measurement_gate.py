@@ -28,8 +28,10 @@ def validate_records(records, metadata):
     Uncertainties are positive one-standard-deviation values in the same units.
     Split labels must be time-ordered (train before test) to prevent leakage.
     """
+    if metadata.get("independent_acquisition") is False:
+        raise ValueError("data must be independently acquired, not model-generated")
     missing_meta = [key for key in REQUIRED_METADATA
-                    if not metadata.get(key)]
+                    if key not in metadata or metadata.get(key) is None or metadata.get(key) == ""]
     if missing_meta:
         raise ValueError("missing provenance metadata: " + ", ".join(missing_meta))
     if metadata.get("independent_acquisition") is not True:
