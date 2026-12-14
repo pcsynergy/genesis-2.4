@@ -159,3 +159,8 @@ jobs:
         run: python -m unittest research.tests.test_upt34_damping_limit -v
       - name: Run UPT-34 damping-limit experiment
         run: python research/examples/upt34_damping_limit_experiment.py
+
+      - name: Run UPT-35 local versus global constraint tests
+        run: python -m unittest research.tests.test_upt35_constraint_hierarchy -v
+      - name: Run UPT-35 constraint hierarchy experiment
+        run: python research/examples/upt35_constraint_hierarchy_experiment.py
