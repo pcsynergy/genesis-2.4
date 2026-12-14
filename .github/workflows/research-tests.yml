@@ -141,3 +141,8 @@ jobs:
         run: python -m unittest research.tests.test_upt30_measurement_gate -v
       - name: Run UPT-30 measurement gate fixture
         run: python research/examples/upt30_measurement_gate_experiment.py
+
+      - name: Run UPT-31 LLG compatibility tests
+        run: python -m unittest research.tests.test_upt31_llg_compatibility -v
+      - name: Run UPT-31 LLG compatibility audit
+        run: python research/examples/upt31_llg_compatibility_experiment.py
