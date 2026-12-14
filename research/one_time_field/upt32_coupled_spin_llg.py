@@ -75,7 +75,7 @@ def velocity(spins, field_strength=1.0, exchange=0.2,
     for m, h in zip(spins, fields):
         precession = cross(m, h)
         double_cross = cross(m, precession)
-        damping = tuple(-alpha*x for x in double_cross)
+        damping = tuple(alpha*x for x in double_cross)
         if include_precession:
             v = tuple(-scale*(p+d) for p, d in zip(precession, damping))
         else:
