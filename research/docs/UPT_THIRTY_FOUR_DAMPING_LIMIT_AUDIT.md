@@ -49,3 +49,6 @@ The implementation evaluates the full and damping-only network vector fields at 
 **UPT-34 result:** the dissipative reduction is an asymptotically directionally valid approximation to LLG in the high-damping limit, with precession-to-damping ratio exactly \(1/\alpha\). This is a property of the standard LLG equation and does not establish new physical content for UPT.
 
 **Next falsifiable step:** use independently measured coupled-spin trajectories and compare the full calibrated LLG model with a preregistered reduced model on held-out times and nodes. A UPT claim requires a measurable prediction not already contained in the LLG baseline.
+
+
+CI coverage: UPT-34 tests and the reproducible sweep are included in the research workflow.
