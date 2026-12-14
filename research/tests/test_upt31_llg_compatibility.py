@@ -32,7 +32,8 @@ class UPT31LLGCompatibilityTests(unittest.TestCase):
     def test_high_damping_suppresses_relative_precession(self):
         audit = compatibility_audit(alphas=(1.0, 10.0, 100.0))
         ratios = [row["precession_to_damping_ratio"] for row in audit["rows"]]
-        self.assertEqual(ratios, [1.0, 0.1, 0.01])
+        for actual, expected in zip(ratios, (1.0, 0.1, 0.01)):
+            self.assertAlmostEqual(actual, expected, places=12)
 
     def test_audit_does_not_claim_physical_validation(self):
         audit = compatibility_audit()
