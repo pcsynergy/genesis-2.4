@@ -60,7 +60,7 @@ def llg_terms(m, field, gamma=1.0, alpha=0.1):
         "velocity": velocity,
         "norm_rate": dot(m, velocity),
         "zeeman_energy_rate": -dot(field, velocity),
-        "target_distance_rate": -dot(
+        "target_distance_rate": dot(
             tuple(m[i] - field[i] / norm(field) for i in range(3)),
             velocity,
         ) if norm(field) > 0 else 0.0,
