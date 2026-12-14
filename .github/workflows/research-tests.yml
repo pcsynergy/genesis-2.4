@@ -146,3 +146,16 @@ jobs:
         run: python -m unittest research.tests.test_upt31_llg_compatibility -v
       - name: Run UPT-31 LLG compatibility audit
         run: python research/examples/upt31_llg_compatibility_experiment.py
+
+      - name: Run UPT-32 coupled-spin LLG tests
+        run: python -m unittest research.tests.test_upt32_coupled_spin_llg -v
+      - name: Run UPT-32 coupled-spin LLG experiment
+        run: python research/examples/upt32_coupled_spin_llg_experiment.py
+      - name: Run UPT-33 local-sphere reduction tests
+        run: python -m unittest research.tests.test_upt33_local_sphere_gradient -v
+      - name: Run UPT-33 local-sphere reduction experiment
+        run: python research/examples/upt33_local_sphere_gradient_experiment.py
+      - name: Run UPT-34 damping-limit tests
+        run: python -m unittest research.tests.test_upt34_damping_limit -v
+      - name: Run UPT-34 damping-limit experiment
+        run: python research/examples/upt34_damping_limit_experiment.py
