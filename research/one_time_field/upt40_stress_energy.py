@@ -89,5 +89,5 @@ def stress_energy_divergence_from_residuals(residuals, time_derivatives,
     vals = tuple(residuals) + tuple(time_derivatives) + tuple(space_derivatives)
     if not all(math.isfinite(x) for x in vals):
         raise ValueError("all values must be finite")
-    return (-sum(r*t for r, t in zip(residuals, time_derivatives)),
-            -sum(r*x for r, x in zip(residuals, space_derivatives)))
+    return (sum(r*t for r, t in zip(residuals, time_derivatives)),
+            sum(r*x for r, x in zip(residuals, space_derivatives)))

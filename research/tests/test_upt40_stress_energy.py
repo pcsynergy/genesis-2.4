@@ -47,8 +47,8 @@ class UPT40StressEnergyTests(unittest.TestCase):
         boxes = (0.7, -0.2, 0.1)
         residuals = field_equation_residuals(self.phi, boxes, self.weights)
         div = stress_energy_divergence_from_residuals(residuals, self.dt, self.dx)
-        expected = (-sum(r*t for r, t in zip(residuals, self.dt)),
-                    -sum(r*x for r, x in zip(residuals, self.dx)))
+        expected = (sum(r*t for r, t in zip(residuals, self.dt)),
+                    sum(r*x for r, x in zip(residuals, self.dx)))
         for a, b in zip(div, expected):
             self.assertAlmostEqual(a, b, places=14)
 
