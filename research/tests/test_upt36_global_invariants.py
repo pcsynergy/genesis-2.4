@@ -32,9 +32,9 @@ class UPT36GlobalInvariantTests(unittest.TestCase):
             initial_spins(5), field_strength=1.2, exchange=0.43, alpha=0.0),
             0.0, places=12)
 
-    def test_exchange_energy_not_individually_conserved(self):
-        self.assertGreater(abs(exchange_energy_rate(
-            initial_spins(5), exchange=0.37, alpha=0.0)), 1e-8)
+    def test_exchange_energy_is_conserved_in_symmetric_precession(self):
+        self.assertAlmostEqual(exchange_energy_rate(
+            initial_spins(5), exchange=0.37, alpha=0.0), 0.0, places=12)
 
     def test_magnetization_norm_not_generally_conserved_with_damping(self):
         self.assertGreater(abs(magnetization_squared_rate(
