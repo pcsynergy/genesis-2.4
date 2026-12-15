@@ -182,3 +182,8 @@ jobs:
         run: python -m unittest research.tests.test_upt39_plove_covariant -v
       - name: Run UPT-39 Lorentz-covariant P-LOVE experiment
         run: python research/examples/upt39_plove_covariant_experiment.py
+
+      - name: Run UPT-40 stress-energy tests
+        run: python -m unittest research.tests.test_upt40_stress_energy -v
+      - name: Run UPT-40 stress-energy experiment
+        run: python research/examples/upt40_stress_energy_experiment.py

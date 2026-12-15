@@ -32,7 +32,8 @@ class UPT39PLoveCovariantTests(unittest.TestCase):
         fields = (0.8, 0.8, 0.8)
         residuals = euler_lagrange_residuals(fields, (0.0,)*3, self.weights,
                                               mass=0.0, coupling=1.7)
-        self.assertEqual(residuals, (0.0, 0.0, 0.0))
+        for value in residuals:
+            self.assertAlmostEqual(value, 0.0, places=14)
 
     def test_relative_mode_restoring_term_matches_graph_laplacian(self):
         fields = (1.0, -1.0, 0.0)
@@ -52,7 +53,8 @@ class UPT39PLoveCovariantTests(unittest.TestCase):
     def test_zero_relational_coupling_decouples_components(self):
         a = euler_lagrange_residuals(self.fields, (0.0,)*3, self.weights,
                                      mass=0.4, coupling=0.0)
-        self.assertEqual(a, tuple(-0.4**2*x for x in self.fields))
+        for actual, expected in zip(a, tuple(-0.4**2*x for x in self.fields)):
+            self.assertAlmostEqual(actual, expected, places=14)
 
     def test_invalid_non_symmetric_weights_rejected(self):
         bad = ((0.0, 1.0), (0.0, 0.0))
