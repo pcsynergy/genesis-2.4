@@ -68,7 +68,7 @@ def stress_energy_tensor_3plus1(fields, time_derivatives, spatial_gradients,
         for b in range(3):
             tensor[a+1][b+1] = (
                 sum(g[a]*g[b] for g in spatial_gradients)
-                + (kinetic - sum(t*t for t in time_derivatives) - u
+                + (sum(t*t for t in time_derivatives) - kinetic - u
                    if a == b else 0.0)
             )
     return tuple(tuple(row) for row in tensor)
