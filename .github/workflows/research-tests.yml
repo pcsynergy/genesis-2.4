@@ -178,3 +178,7 @@ jobs:
         run: python -m unittest research.tests.test_upt38_plove_field -v
       - name: Run UPT-38 P-LOVE relational-field experiment
         run: python research/examples/upt38_plove_field_experiment.py
+      - name: Run UPT-39 Lorentz-covariant P-LOVE tests
+        run: python -m unittest research.tests.test_upt39_plove_covariant -v
+      - name: Run UPT-39 Lorentz-covariant P-LOVE experiment
+        run: python research/examples/upt39_plove_covariant_experiment.py
