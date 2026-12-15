@@ -169,3 +169,8 @@ jobs:
         run: python -m unittest research.tests.test_upt36_global_invariants -v
       - name: Run UPT-36 global invariant audit
         run: python research/examples/upt36_global_invariant_experiment.py
+
+      - name: Run UPT-37 symmetry-breaking tests
+        run: python -m unittest research.tests.test_upt37_symmetry_breaking -v
+      - name: Run UPT-37 symmetry-breaking experiment
+        run: python research/examples/upt37_symmetry_breaking_experiment.py
