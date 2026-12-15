@@ -174,3 +174,7 @@ jobs:
         run: python -m unittest research.tests.test_upt37_symmetry_breaking -v
       - name: Run UPT-37 symmetry-breaking experiment
         run: python research/examples/upt37_symmetry_breaking_experiment.py
+      - name: Run UPT-38 P-LOVE relational-field tests
+        run: python -m unittest research.tests.test_upt38_plove_field -v
+      - name: Run UPT-38 P-LOVE relational-field experiment
+        run: python research/examples/upt38_plove_field_experiment.py
